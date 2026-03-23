@@ -1,0 +1,190 @@
+    1  22/03/2026 23:45:54 git init
+    2  22/03/2026 23:45:54 git init
+    3  22/03/2026 23:45:54 git config --global user.name GabrielYukio1
+    4  22/03/2026 23:45:54 git config --global user.name 
+    5  22/03/2026 23:45:54 git config --global user.email gabrielyukio77@gmail.com
+    6  22/03/2026 23:45:54 git remote add origin https://github.com/GabrielYukio1/Gerencia-de-Configuracao.git
+    7  22/03/2026 23:45:54 git push -u origin main
+    8  22/03/2026 23:45:54 git push -u origin master
+    9  22/03/2026 23:45:54 git push -u origin Contexto-HistoricoV.1.0.0
+   10  22/03/2026 23:45:54 git remote add origin https://github.com/GabrielYukio1/Gerencia-de-Configuracao.git
+   11  22/03/2026 23:45:54 git push -u origin master
+   12  22/03/2026 23:45:54 git push -u origin main
+   13  22/03/2026 23:45:54 git push -u origin main IntroducaoV.1.0.0
+   14  22/03/2026 23:45:54 git push -u origin main Contexto-HistoricoV.1.0.0
+   15  22/03/2026 23:45:54 git branch
+   16  22/03/2026 23:45:54 git checkout Contexto-HistoricoV.1.0.0
+   17  22/03/2026 23:45:54 git checkout main
+   18  22/03/2026 23:45:54 git status
+   19  22/03/2026 23:45:54 git add . 
+   20  22/03/2026 23:45:54 git status
+   21  22/03/2026 23:45:54 git init
+   22  22/03/2026 23:45:54 git config --global user.name GabrielYukio1
+   23  22/03/2026 23:45:54 git config --global user.email gabrielyukio77@gmail.com
+   24  22/03/2026 23:45:54 git status
+   25  22/03/2026 23:45:54 git add . 
+   26  22/03/2026 23:45:54 git remote add origin https://github.com/GabrielYukio1/Gerencia-de-Configuracao.git
+   27  22/03/2026 23:45:54 git push origin master
+   28  22/03/2026 23:45:54 git checkout main 
+   29  22/03/2026 23:45:54 git checkout master
+   30  22/03/2026 23:45:54 git branch
+   31  22/03/2026 23:45:54 git branch master
+   32  22/03/2026 23:45:54 git status
+   33  22/03/2026 23:45:54 git commit -m Atualização
+   34  22/03/2026 23:45:54 git status
+   35  22/03/2026 23:45:54 git remote add origin https://github.com/GabrielYukio1/Gerencia-de-Configuracao.git
+   36  22/03/2026 23:45:54 git push
+   37  22/03/2026 23:45:54 git push --set-upstream origin master
+   38  22/03/2026 23:45:54 git checkout main 
+   39  22/03/2026 23:45:54 git pull origin main
+   40  22/03/2026 23:45:54 git checkout -b IntroducaoV.1.0.0
+   41  22/03/2026 23:45:54 <h2>Introdução</h2>
+   42  22/03/2026 23:45:54 <p>
+   43  22/03/2026 23:45:54 A Segunda Guerra Mundial foi um dos maiores conflitos armados da história da humanidade, ocorrendo entre os anos de 1939 e 1945. 
+   44  22/03/2026 23:45:54 Envolveu a maioria das nações do mundo, divididas em duas alianças militares opostas: os Aliados e o Eixo. 
+   45  22/03/2026 23:45:54 O conflito teve início com a invasão da Polônia pela Alemanha nazista, sob o comando de Adolf Hitler, e se estendeu por diversos continentes, 
+   46  22/03/2026 23:45:54 causando dezenas de milhões de mortes, destruições em larga escala e consequências políticas, econômicas e sociais profundas. 
+   47  22/03/2026 23:45:54 Este trabalho tem como objetivo apresentar os principais aspectos desse conflito, seus antecedentes, os envolvidos, os desdobramentos e seus impactos duradouros.
+   48  22/03/2026 23:45:54 </p>
+   49  22/03/2026 23:45:54 git status
+   50  22/03/2026 23:45:54 git init
+   51  22/03/2026 23:45:54 git config --global user.name GabrielYukio1
+   52  22/03/2026 23:45:54 git config --global user.name 
+   53  22/03/2026 23:45:54 git config --global user.email gabrielyukio77@gmail.com
+   54  22/03/2026 23:45:54 git config --global user.email 
+   55  22/03/2026 23:45:54 git clone https://github.com/GabrielYukio1/caos-controlado-GabrielYukio1.git
+   56  22/03/2026 23:45:54 git checkout -b documentacao-javadoc
+   57  22/03/2026 23:45:54 git status
+   58  22/03/2026 23:45:54 git add caos-controlado-GabrielYukio1
+   59  22/03/2026 23:45:54 git commit -m "Documentação javadoc"
+   60  22/03/2026 23:45:54 git push origin documentacao-javadoc
+   61  22/03/2026 23:45:54 git status
+   62  22/03/2026 23:45:54 git push origin documentacao-javadoc
+   63  22/03/2026 23:45:54 git push origin main
+   64  22/03/2026 23:45:54 git c
+   65  22/03/2026 23:45:54 git clear
+   66  22/03/2026 23:45:54 git clean
+   67  22/03/2026 23:45:54 git init
+   68  22/03/2026 23:45:54 git config global user.name GabrielYukio1
+   69  22/03/2026 23:45:54 git clone https://github.com/Atividade-Debug/detetive-de-codigo-GabrielYukio1.git
+   70  22/03/2026 23:45:54 cd C:\Users\Imkir\OneDrive\Área de Trabalho\detetive-de-codigo-GabrielYukio1
+   71  22/03/2026 23:45:54 git status
+   72  22/03/2026 23:45:54 git add . 
+   73  22/03/2026 23:45:54 git status
+   74  22/03/2026 23:45:54 git status
+   75  22/03/2026 23:45:54 git add . 
+   76  22/03/2026 23:45:54 git status
+   77  22/03/2026 23:45:54 git commit -m "detetive"
+   78  22/03/2026 23:45:54 git checkout -b detetive1
+   79  22/03/2026 23:45:54 git push origin detetive1
+   80  22/03/2026 23:45:54 git status
+   81  22/03/2026 23:45:54 git add . 
+   82  22/03/2026 23:45:54 git status
+   83  22/03/2026 23:45:54 git commit -m "Detetive joao"
+   84  22/03/2026 23:45:54 git status
+   85  22/03/2026 23:45:54 git push origin detetive1
+   86  22/03/2026 23:45:54 git init
+   87  22/03/2026 23:45:54 git add . 
+   88  22/03/2026 23:45:54 git status
+   89  22/03/2026 23:45:54 git commit -m "detetive joao"
+   90  22/03/2026 23:45:54 git push origin detetive 1
+   91  22/03/2026 23:45:54 git status
+   92  22/03/2026 23:45:54 git push origin detetive1
+   93  22/03/2026 23:45:54 .code
+   94  22/03/2026 23:45:54 code
+   95  22/03/2026 23:48:19 whoami
+   96  22/03/2026 23:48:22 pwd
+   97  22/03/2026 23:48:26 ls
+   98  22/03/2026 23:49:19 mkdir linux\_pratica
+   99  22/03/2026 23:49:33 cd linux\_pratica
+  100  22/03/2026 23:49:36 pwd
+  101  22/03/2026 23:49:53 mkdir textos
+  102  22/03/2026 23:49:59 mkdir copias
+  103  22/03/2026 23:50:01 mkdir backup
+  104  22/03/2026 23:50:02 ls
+  105  22/03/2026 23:50:33 touch textos/anotacoes.txt
+  106  22/03/2026 23:50:36 touch textos/comandos.txt
+  107  22/03/2026 23:50:39 touch textos/resumo.txt
+  108  22/03/2026 23:50:40 touch textos/resumo.txt
+  109  22/03/2026 23:50:52 ls textos
+  110  22/03/2026 23:51:13 echo "Linux é um sistema operacional." \> textos/anotacoes.txt
+  111  22/03/2026 23:51:18 echo "O terminal permite executar comandos." \>\> textos/anotacoes.txt
+  112  22/03/2026 23:51:21 echo "cp copia arquivos." \>\> textos/anotacoes.txt
+  113  22/03/2026 23:51:25 echo "mkdir cria diretórios." \>\> textos/anotacoes.txt
+  114  22/03/2026 23:51:29 echo "touch cria arquivos vazios." \>\> textos/anotacoes.txt
+  115  22/03/2026 23:52:25 echo tail - mostra as últimas linhas de um arquivo
+  116  22/03/2026 23:52:51 echo tail - mostra as últimas linhas de um arquivo \>\> comandos.txt
+  117  22/03/2026 23:54:49 echo ls \- lista arquivos e diretórios \>\> comandos.txt
+  118  22/03/2026 23:54:59 echo cp \- copia arquivos \>\> comandos.txt
+  119  22/03/2026 23:55:12 echo touch cria arquivos \>\> comandos.txt
+  120  22/03/2026 23:55:24 echo head mostra as 1 linhas \>\> comandos.txt
+  121  22/03/2026 23:55:40 echo pwd mostra o diretório que estou \>\> comandos.txt
+  122  22/03/2026 23:55:49 echo mkdir cria diretórios \>\> comandos.txt
+  123  22/03/2026 23:56:05 echo cat exibe conteudos \>\> comandos.txt
+  124  22/03/2026 23:56:37 echo echo printa o texto \>\> comandos.txt
+  125  22/03/2026 23:56:53 echo mv renomeia ou move arquivos \>\> comandos.txt
+  126  22/03/2026 23:57:25 echo na aula foi passado para fazermos essa atividade para treinar comandos do linux \>\> resumo.txt
+  127  22/03/2026 23:58:02 echo foi passado sobre as dependencias do linux \>\> resumo.txt
+  128  22/03/2026 23:58:20 echo foi passado sobre update x upgrade \>\> resumo.txt
+  129  22/03/2026 23:58:44 echo e também foi passado sobre apt, dnf e pacman \>\> resumo.txt
+  130  22/03/2026 23:59:37 clear
+  131  22/03/2026 23:59:40 pwd
+  132  22/03/2026 23:59:41 ls
+  133  22/03/2026 23:59:45 cd textos
+  134  22/03/2026 23:59:47 pwd
+  135  22/03/2026 23:59:48 ls
+  136  22/03/2026 23:59:50 cd ..
+  137  22/03/2026 23:59:52 pwd
+  138  23/03/2026 00:00:40 ls \-l
+  139  23/03/2026 00:00:44 ls \-la
+  140  23/03/2026 00:00:48 ls \-l textos
+  141  23/03/2026 00:01:25 -a
+  142  23/03/2026 00:01:27 ls -a
+  143  23/03/2026 00:01:38 ls -la 
+  144  23/03/2026 00:02:21 clear
+  145  23/03/2026 00:02:30 head textos/anotacoes.txt
+  146  23/03/2026 00:02:43 head textos/anotacoes.txt
+  147  23/03/2026 00:02:47 tail textos/anotacoes.txt
+  148  23/03/2026 00:02:52 cat textos/anotacoes.txt
+  149  23/03/2026 00:03:39 echo mv move e renomeia arquivos \>\> textos/anotacoes.txt
+  150  23/03/2026 00:03:53 cat textos/anotacoes.txt
+  151  23/03/2026 00:04:37 clear
+  152  23/03/2026 00:04:44 less textos/comandos.txt
+  153  23/03/2026 00:05:35 cp textos/anotacoes.txt copias/
+  154  23/03/2026 00:05:39 cp textos/comandos.txt copias/
+  155  23/03/2026 00:05:42 ls copias
+  156  23/03/2026 00:06:14 clear
+  157  23/03/2026 00:06:21 mv textos/resumo.txt textos/resumo-aula.txt
+  158  23/03/2026 00:06:29 mv copias/anotacoes.txt backup/
+  159  23/03/2026 00:06:33 ls textos
+  160  23/03/2026 00:06:36 ls backup
+  161  23/03/2026 00:07:30 clear
+  162  23/03/2026 00:07:37 cp textos/comandos.txt backup/comandos-bkp.txt
+  163  23/03/2026 00:07:41 ls backup
+  164  23/03/2026 00:08:22 touch backup/teste.txt
+  165  23/03/2026 00:08:32 ls \-l backup
+  166  23/03/2026 00:09:08 wc textos/comandos.txt
+  167  23/03/2026 00:09:12 wc \-l textos/comandos.txt
+  168  23/03/2026 00:10:14 grepp cp textos/comandos.txt
+  169  23/03/2026 00:10:21 grep cp textos/comandos.txt
+  170  23/03/2026 00:10:25 grep mkdir textos/comandos.txt
+  171  23/03/2026 00:11:27 clear
+  172  23/03/2026 00:11:29 whoami
+  173  23/03/2026 00:11:30 uname
+  174  23/03/2026 00:11:37 unaame \-a
+  175  23/03/2026 00:11:40 uname \-a
+  176  23/03/2026 00:12:22 clear
+  177  23/03/2026 00:12:23 man ls
+  178  23/03/2026 00:12:29 ls \--help
+  179  23/03/2026 00:13:33 HISTTIMEFORMAT="%d/%m/%Y %T " history \> historico-comandos.txt
+  180  23/03/2026 00:13:41 echo "Usuário: $(whoami)" \>\> historico-comandos.txt
+  181  23/03/2026 00:13:46 echo "Hostname: $(hostname)" \>\> historico-comandos.txt
+  182  23/03/2026 00:13:50 echo "Data/Hora: $(date)" \>\> historico-comandos.txt
+  183  23/03/2026 00:13:53 echo "Diretório home: $HOME" \>\> historico-comandos.txt
+  184  23/03/2026 00:13:56 md5sum historico-comandos.txt \> historico-comandos.md5
+  185  23/03/2026 00:14:11 HISTTIMEFORMAT="%d/%m/%Y %T " history \> historico-comandos.txt
+  186  23/03/2026 00:14:36 HISTTIMEFORMAT="%d/%m/%Y %T " history > historico-comandos.txt
+Usuário: Imkir
+Hostname: DESKTOP-VIB7O43
+Data/Hora: Mon, Mar 23, 2026 12:16:06 AM
+Diretório home: /c/Users/Imkir
